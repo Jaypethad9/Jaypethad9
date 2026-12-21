@@ -4,7 +4,7 @@
 
 I’m Jay, a computer science student at **MIT ADT University** in Pune, graduating in **2027**. I’m looking for opportunities in **Python backend development and AI engineering**.
 
-I like building software people can check for themselves. My invoice app puts extracted totals beside the original document. My college handbook assistant shows the page behind each answer. For my travel planner, I built an evaluation suite to see where the agents were getting stuck.
+I like building software people can check for themselves. My invoice app puts extracted totals beside the original document. For my travel planner, I built an evaluation suite to see where the agents were getting stuck.
 
 ## 🌐 Socials
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/pethad__jay/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jay-pethad-963486271/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:jpethad9@gmail.com)
@@ -37,12 +37,6 @@ I built Folio to turn a folder of Amazon India invoices into one Excel workbook.
 [**Explore 12 sample invoices**](https://folio-invoices-4z4m.onrender.com/demo/) · [Source code](https://github.com/Jaypethad9/amazon_invoice_extractor) · [Dashboard preview](https://github.com/Jaypethad9/amazon_invoice_extractor/blob/main/docs/dashboard.png)
 
 *The free Render instance may take a moment to wake up.*
-
-### [College Rulebook Q&A](https://github.com/Jaypethad9/Gen-Ai-Project)
-
-**Python · FAISS · Sentence Transformers · Gemini**
-
-Students can upload a handbook and ask questions in plain English. The app retrieves three relevant passages, shows the source text and page numbers, and tells the student when the handbook doesn’t support an answer.
 
 ### [Five playable browser games](https://github.com/Jaypethad9/game-portfolio)
 
@@ -83,8 +77,6 @@ Worked with designers and backend developers on web projects and shared progress
 
 **Backend systems**
 
-- [Healthcare API](https://github.com/Jaypethad9/WhatBytes-Internship-Assignment) — Django REST Framework, PostgreSQL and JWT authentication for patient records, doctors and assignments.
-- [Shipping box selection](https://github.com/Jaypethad9/django-box-selection-system) — Recommends the lowest-cost suitable box using dimensions, rotation and weight limits.
 - [HealthRx webhook assignment](https://github.com/Jaypethad9/healthrx-webhook-assignment) — Java and Spring Boot project.
 
 **Web apps and team projects**
@@ -99,6 +91,12 @@ Worked with designers and backend developers on web projects and shared progress
 [Django projects](https://github.com/Jaypethad9/Django-projects) · [Hackathon 2024 dependencies](https://github.com/Jaypethad9/Hackathon-2024)
 
 </details>
+
+## Academic & Technical Assignments
+
+- [College Rulebook Q&A](https://github.com/Jaypethad9/Gen-Ai-Project) — Python · FAISS · Sentence Transformers · Gemini. Students can upload a handbook and ask questions in plain English. The app retrieves three relevant passages, shows the source text and page numbers, and tells the student when the handbook doesn’t support an answer.
+- [Healthcare API](https://github.com/Jaypethad9/WhatBytes-Internship-Assignment) — Django REST Framework, PostgreSQL and JWT authentication for patient records, doctors and assignments.
+- [Shipping box selection](https://github.com/Jaypethad9/django-box-selection-system) — Recommends the lowest-cost suitable box using dimensions, rotation and weight limits.
 
 ## Education
 
