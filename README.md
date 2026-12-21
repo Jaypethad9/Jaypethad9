@@ -34,6 +34,8 @@ I built Folio to turn a folder of Amazon India invoices into one Excel workbook.
 - Starts image recognition in the browser and lets Django validate results before repeating OCR.
 - Includes **50 automated tests** with GitHub Actions.
 
+[![Folio dashboard showing invoice totals, seller filters and Excel export](https://raw.githubusercontent.com/Jaypethad9/amazon_invoice_extractor/main/docs/dashboard.png)](https://folio-invoices-4z4m.onrender.com/demo/)
+
 [**Explore 12 sample invoices**](https://folio-invoices-4z4m.onrender.com/demo/) · [Source code](https://github.com/Jaypethad9/amazon_invoice_extractor) · [Dashboard preview](https://github.com/Jaypethad9/amazon_invoice_extractor/blob/main/docs/dashboard.png)
 
 *The free Render instance may take a moment to wake up.*
@@ -49,7 +51,41 @@ Start with my [nine-level platformer](https://jaypethad.itch.io/platformer-game)
 [Top Down Driver](https://jaypethad.itch.io/top-down-driver) · [Snowboarder](https://jaypethad.itch.io/snowboarder-game) · [Chess](https://jaypethad.itch.io/chess-game) · [Quiz-I-Cool](https://jaypethad.itch.io/quiz-game)
 
 ## 💻 Tech Stack
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Gunicorn](https://img.shields.io/badge/gunicorn-%298729.svg?style=for-the-badge&logo=gunicorn&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
+
+**Backend & databases**
+
+![Python](https://img.shields.io/badge/Python-155B50?style=flat-square&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-155B50?style=flat-square&logo=django&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST%20APIs-155B50?style=flat-square)
+![SQL](https://img.shields.io/badge/SQL-155B50?style=flat-square)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-155B50?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-155B50?style=flat-square&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-155B50?style=flat-square&logo=sqlite&logoColor=white)
+
+**AI & data**
+
+![LangGraph](https://img.shields.io/badge/LangGraph-57449A?style=flat-square&logo=langgraph&logoColor=white)
+![LLM integrations](https://img.shields.io/badge/LLM%20integrations-57449A?style=flat-square)
+![MCP](https://img.shields.io/badge/MCP-57449A?style=flat-square)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-57449A?style=flat-square&logo=tensorflow&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-57449A?style=flat-square&logo=opencv&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-57449A?style=flat-square&logo=pandas&logoColor=white)
+![OpenPyXL](https://img.shields.io/badge/OpenPyXL-57449A?style=flat-square)
+
+**Other languages & game development**
+
+![Java](https://img.shields.io/badge/Java-235780?style=flat-square)
+![JavaScript](https://img.shields.io/badge/JavaScript-235780?style=flat-square&logo=javascript&logoColor=white)
+![C](https://img.shields.io/badge/C-235780?style=flat-square&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-235780?style=flat-square&logo=cplusplus&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-235780?style=flat-square)
+![Unity](https://img.shields.io/badge/Unity-235780?style=flat-square&logo=unity&logoColor=white)
+
+**Development & API testing**
+
+![Git](https://img.shields.io/badge/Git-374151?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-374151?style=flat-square&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-374151?style=flat-square&logo=postman&logoColor=white)
 
 ## Experience
 
