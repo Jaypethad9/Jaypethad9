@@ -1,6 +1,6 @@
 ![Jay Pethad — Python backend and AI engineering, Pune, India](assets/horizon.svg)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jay-pethad-963486271/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:jpethad9@gmail.com) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/pethad__jay/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jay-pethad-963486271/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:jpethad9@gmail.com)
 
 [**Try Atlas**](https://atlas-travel-planner.onrender.com/) · [**Try Folio**](https://folio-invoices-4z4m.onrender.com/) · [**Play my games**](https://jaypethad.itch.io/)
 
