@@ -2,13 +2,41 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jay-pethad-963486271/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:jpethad9@gmail.com) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/pethad__jay/)
 
-[**Try Folio**](https://folio-invoices-4z4m.onrender.com/demo/) · [**Play my games**](https://jaypethad.itch.io/)
+[**Try Atlas**](https://atlas-travel-planner.onrender.com/) · [**Try Folio**](https://folio-invoices-4z4m.onrender.com/demo/) · [**Play my games**](https://jaypethad.itch.io/)
 
 I’m Jay, a computer science student at **MIT ADT University** in Pune, graduating in **2027**. I’m looking for opportunities in **Python backend development and AI engineering**.
 
-I like building software people can check for themselves. My invoice app puts extracted totals beside the original document. For my travel planner, I built an evaluation suite to see where the agents were getting stuck.
+I like building software people can check for themselves. My invoice app puts extracted totals beside the original document. In Atlas, you can open any day on a map and ask for a different plan before you save it.
 
 ## Selected work
+
+### [Atlas · Multi-agent AI travel planner](https://github.com/Jaypethad9/Multi-Agent-AI-travel-planner)
+
+**Python · Django · LangGraph · Groq · SQLite · Leaflet**
+
+I built Atlas around the part of trip planning where you change your mind. Say you want to keep a hike on day three but leave after breakfast. You can ask for that change without entering your dates, budget and preferences all over again.
+
+- A LangGraph supervisor picks the agents needed for each trip. Django streams their progress to the browser.
+- SQLite stores the itinerary and a checkpoint so you can reopen a draft, revise it or approve it for export.
+- The map shows stops by day, and the flight view links to Google Flights so you can check estimated fares against actual options.
+
+[![Atlas showing a five-day trip from Mumbai to Tokyo with the first evening in Asakusa expanded](https://raw.githubusercontent.com/Jaypethad9/Multi-Agent-AI-travel-planner/main/docs/tokyo.png)](https://atlas-travel-planner.onrender.com/)
+
+[**Plan a trip**](https://atlas-travel-planner.onrender.com/) · [Source code](https://github.com/Jaypethad9/Multi-Agent-AI-travel-planner) · [How it works](https://github.com/Jaypethad9/Multi-Agent-AI-travel-planner#inside-the-planner)
+
+*The free demo may take a moment to wake up. Download your plan before leaving, since saved trips disappear when the service spins down.*
+
+<details>
+<summary>How I evaluated an earlier version of the planner</summary>
+
+I wrote 10 cases to track answer quality, agent selection, latency and execution failures. After debugging runtime errors and refining the scoring logic, I reran the same cases.
+
+| Measure | First run | After changes |
+| --- | ---: | ---: |
+| Cases completed successfully | 2 of 10 | **10 of 10** |
+| Average heuristic score | 15% | **84.9%** |
+
+</details>
 
 ### [Folio · Amazon Invoice Extractor](https://github.com/Jaypethad9/amazon_invoice_extractor)
 
@@ -26,22 +54,9 @@ I built Folio to turn a folder of Amazon India invoices into one Excel workbook.
 
 *The free Render instance may take a moment to wake up.*
 
-### Multi-agent AI travel planner
+### [Game portfolio · Five playable browser games](https://github.com/Jaypethad9/game-portfolio)
 
-**Python · LangGraph · MCP · PostgreSQL** · *Source not yet public*
-
-What happens when a flight fits the budget but conflicts with the itinerary? I built a supervisor that routes requests between flight, hotel, budget, weather and itinerary agents. It asks for missing details and coordinates changes when constraints conflict.
-
-I wrote 10 evaluation cases to track answer quality, agent selection, latency and execution failures. After debugging runtime errors and refining the evaluation logic, I recorded these results on that suite.
-
-| Measure | First run | Latest run |
-| --- | ---: | ---: |
-| Cases that completed successfully | 2 of 10 | **10 of 10** |
-| Average heuristic score | 15% | **84.9%** |
-
-### [Five playable browser games](https://github.com/Jaypethad9/game-portfolio)
-
-**Unity · C#**/[Play on itch.io](https://jaypethad.itch.io/)
+**Unity · C#** · [Play on itch.io](https://jaypethad.itch.io/)
 
 Start with my [nine-level platformer](https://jaypethad.itch.io/platformer-game). The first jump takes you over a saw, past a cherry and straight toward an enemy.
 
