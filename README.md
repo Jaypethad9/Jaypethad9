@@ -4,21 +4,19 @@
 
 [**Try Atlas**](https://atlas-travel-planner.onrender.com/) · [**Try Folio**](https://folio-invoices-4z4m.onrender.com/) · [**Play my games**](https://jaypethad.itch.io/)
 
-I’m Jay, a computer science student at **MIT ADT University** in Pune, graduating in **2027**. I’m looking for opportunities in **Python backend development and AI engineering**.
+Hi, I’m Jay. I’m studying computer science at MIT ADT University in Pune and graduating in 2027. I’m looking for work in **Python backend development and AI engineering**.
 
-I like building software people can check for themselves. My invoice app puts extracted totals beside the original document. In Atlas, you can open any day on a map and ask for a different plan before you save it.
+I mostly write Python. I’ve also made five games in Unity, all playable in a browser.
 
-## Selected work
+## What I’ve been working on
 
 ### [Atlas · Multi-agent AI travel planner](https://github.com/Jaypethad9/Multi-Agent-AI-travel-planner)
 
-**Python · Django · LangGraph · Groq · SQLite · Leaflet**
+I tried planning an eight-day trip from Mumbai to Bali. The itinerary had all eight days. The map went straight from day four to day seven.
 
-I built Atlas around the part of trip planning where you change your mind. Say you want to keep a hike on day three but leave after breakfast. You can ask for that change without entering your dates, budget and preferences all over again.
+The map only showed days with a place it could locate. Now the dates you enter determine the day buttons, even when Atlas can’t place a stop.
 
-- A LangGraph supervisor picks the agents needed for each trip. Django streams their progress to the browser.
-- SQLite stores the itinerary and a checkpoint so you can reopen a draft, revise it or approve it for export.
-- The map shows stops by day, and the flight view links to Google Flights so you can check estimated fares against actual options.
+Atlas uses LangGraph to coordinate flight, hotel, weather and budget research. Django sends progress updates to the browser as each agent finishes. I save a checkpoint in SQLite so you can come back to a draft and ask for a change as small as “keep the hike, but let me sleep in.”
 
 [![Atlas showing a five-day trip from Mumbai to Tokyo with the first evening in Asakusa expanded](https://raw.githubusercontent.com/Jaypethad9/Multi-Agent-AI-travel-planner/main/docs/tokyo.png)](https://atlas-travel-planner.onrender.com/)
 
@@ -40,13 +38,9 @@ I wrote 10 cases to track answer quality, agent selection, latency and execution
 
 ### [Folio · Amazon Invoice Extractor](https://github.com/Jaypethad9/amazon_invoice_extractor)
 
-**Django · PyMuPDF · Tesseract OCR · JavaScript · SQLite**
+If you’ve already fixed a GST amount once, uploading the same invoice again shouldn’t undo your work. Folio remembers those corrections and lets you check each number against the original invoice before exporting to Excel.
 
-I built Folio to turn a folder of Amazon India invoices into one Excel workbook. It reads embedded PDF text directly and uses OCR for photos and scans. Users can check GST amounts against the original, compare duplicates and keep their corrections when they upload the same invoice again.
-
-- Extracts **17 invoice fields** and accepts batches of up to **25 files**.
-- Starts image recognition in the browser and lets Django validate results before repeating OCR.
-- Includes **50 automated tests** with GitHub Actions.
+It handles up to 25 Amazon India invoices at a time. I use PyMuPDF for PDFs with selectable text and Tesseract OCR for scans and photos. Folio extracts 17 fields per invoice. I run 50 automated tests through GitHub Actions.
 
 [![Folio dashboard showing invoice totals, seller filters and Excel export](https://raw.githubusercontent.com/Jaypethad9/amazon_invoice_extractor/main/docs/dashboard.png)](https://folio-invoices-4z4m.onrender.com/demo/)
 
@@ -56,9 +50,7 @@ I built Folio to turn a folder of Amazon India invoices into one Excel workbook.
 
 ### [Game portfolio · Five playable browser games](https://github.com/Jaypethad9/game-portfolio)
 
-**Unity · C#** · [Play on itch.io](https://jaypethad.itch.io/)
-
-Start with my [nine-level platformer](https://jaypethad.itch.io/platformer-game). The first jump takes you over a saw, past a cherry and straight toward an enemy.
+I made these in Unity with C#. If you only try one, start with my [nine-level platformer](https://jaypethad.itch.io/platformer-game). The first jump takes you over a saw, past a cherry and straight toward an enemy.
 
 [![Play the platformer — a jump over a saw in the first level](https://raw.githubusercontent.com/Jaypethad9/game-portfolio/HEAD/screenshots/platformer.png)](https://jaypethad.itch.io/platformer-game)
 
@@ -69,24 +61,25 @@ Start with my [nine-level platformer](https://jaypethad.itch.io/platformer-game)
 **Backend Developer Intern · InnoBytes (Erfinden Technologies)**  
 June – November 2025
 
-Built five Django APIs for login, products and orders. I worked on database models and queries, tested features before release and helped deploy the application.
+I built five Django APIs for login, products and orders, worked on the database queries behind them and helped test and deploy the app.
 
 **Django Developer Intern · The Breakout Hunt**  
 January – March 2025
 
-Worked with senior developers to turn stakeholder requirements into Django features, document changes and track delivery dates.
+I worked with senior developers on Django features, documented what changed and tracked release dates.
 
 **Freelance Developer · Upwork**  
 December 2023 – October 2024
 
-Scoped client projects, planned milestones and managed delivery and communication from requirements through handoff.
+I worked directly with clients to agree on what to build, split the work into milestones and hand over the finished project.
 
 **Web Development Intern · Cyber Sanskar**  
 June – September 2023
 
-Worked with designers and backend developers on web projects and shared progress with partner teams.
+I worked with designers and backend developers on web projects and shared progress with partner teams.
 
-## 💻 Tech Stack
+<details>
+<summary>Languages and tools I’ve used</summary>
 
 **Backend & databases**
 
@@ -123,6 +116,8 @@ Worked with designers and backend developers on web projects and shared progress
 ![GitHub](https://img.shields.io/badge/GitHub-374151?style=flat-square&logo=github&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-374151?style=flat-square&logo=postman&logoColor=white)
 
+</details>
+
 ## More projects
 
 - [Commission Zero](https://github.com/Jaypethad9/Commission_Zero) — A service marketplace with customer and provider dashboards, approval flows and chat. [Related repository](https://github.com/Jaypethad9/comissionzeroo)
@@ -151,11 +146,15 @@ Worked with designers and backend developers on web projects and shared progress
 **B.Tech in Computer Science and Engineering** · MIT ADT University, Pune · 2024–2027 (expected)  
 **Diploma in Computer Engineering** · Vidyalankar Polytechnic, Mumbai · 2021–2024
 
-## 📊 GitHub Stats
+<details>
+<summary>GitHub activity</summary>
+
 ![](https://github-readme-stats.shion.dev/api?username=Jaypethad9&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
 ![](https://streak-stats.demolab.com/?user=Jaypethad9&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=Jaypethad9&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
+</details>
+
 ---
 
-**Interested in working together?** [Email me](mailto:jpethad9@gmail.com) or [connect on LinkedIn](https://www.linkedin.com/in/jay-pethad-963486271/).
+[Email me](mailto:jpethad9@gmail.com) or [connect on LinkedIn](https://www.linkedin.com/in/jay-pethad-963486271/).
