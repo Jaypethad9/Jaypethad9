@@ -42,9 +42,9 @@ If you’ve already fixed a GST amount once, uploading the same invoice again sh
 
 It handles up to 25 Amazon India invoices at a time. I use PyMuPDF for PDFs with selectable text and Tesseract OCR for scans and photos. Folio extracts 17 fields per invoice. I run 50 automated tests through GitHub Actions.
 
-[![Folio dashboard showing invoice totals, seller filters and Excel export](https://raw.githubusercontent.com/Jaypethad9/amazon_invoice_extractor/main/docs/dashboard.png)](https://folio-invoice-extractor.onrender.com/demo/)
+[![Folio dashboard showing invoice totals, seller filters and Excel export](https://raw.githubusercontent.com/Jaypethad9/amazon_invoice_extractor/main/docs/dashboard.png)](https://folio-invoice-extractor.onrender.com/)
 
-[**Explore 12 sample invoices**](https://folio-invoice-extractor.onrender.com/demo/) · [Source code](https://github.com/Jaypethad9/amazon_invoice_extractor) · [Dashboard preview](https://github.com/Jaypethad9/amazon_invoice_extractor/blob/main/docs/dashboard.png)
+[**Explore 12 sample invoices**](https://folio-invoice-extractor.onrender.com/) · [Source code](https://github.com/Jaypethad9/amazon_invoice_extractor) · [Dashboard preview](https://github.com/Jaypethad9/amazon_invoice_extractor/blob/main/docs/dashboard.png)
 
 *The free Render instance may take a moment to wake up.*
 
