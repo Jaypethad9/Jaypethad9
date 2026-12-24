@@ -2,7 +2,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jay-pethad-963486271/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:jpethad9@gmail.com)
 
-[**Try Atlas**](https://atlas-travel-planner.onrender.com/) · [**Try Folio**](https://folio-invoices-4z4m.onrender.com/) · [**Play my games**](https://jaypethad.itch.io/)
+[**Try Atlas**](https://atlas-travel-planner.onrender.com/) · [**Try Folio**](https://folio-invoice-extractor.onrender.com/) · [**Play my games**](https://jaypethad.itch.io/)
 
 Hi, I’m Jay. I’m studying computer science at MIT ADT University in Pune and graduating in 2027. I’m looking for work in **Python backend development and AI engineering**.
 
@@ -42,9 +42,9 @@ If you’ve already fixed a GST amount once, uploading the same invoice again sh
 
 It handles up to 25 Amazon India invoices at a time. I use PyMuPDF for PDFs with selectable text and Tesseract OCR for scans and photos. Folio extracts 17 fields per invoice. I run 50 automated tests through GitHub Actions.
 
-[![Folio dashboard showing invoice totals, seller filters and Excel export](https://raw.githubusercontent.com/Jaypethad9/amazon_invoice_extractor/main/docs/dashboard.png)](https://folio-invoices-4z4m.onrender.com/demo/)
+[![Folio dashboard showing invoice totals, seller filters and Excel export](https://raw.githubusercontent.com/Jaypethad9/amazon_invoice_extractor/main/docs/dashboard.png)](https://folio-invoice-extractor.onrender.com/demo/)
 
-[**Explore 12 sample invoices**](https://folio-invoices-4z4m.onrender.com/demo/) · [Source code](https://github.com/Jaypethad9/amazon_invoice_extractor) · [Dashboard preview](https://github.com/Jaypethad9/amazon_invoice_extractor/blob/main/docs/dashboard.png)
+[**Explore 12 sample invoices**](https://folio-invoice-extractor.onrender.com/demo/) · [Source code](https://github.com/Jaypethad9/amazon_invoice_extractor) · [Dashboard preview](https://github.com/Jaypethad9/amazon_invoice_extractor/blob/main/docs/dashboard.png)
 
 *The free Render instance may take a moment to wake up.*
 
