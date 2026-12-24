@@ -8,19 +8,9 @@ I build **Python and Django backends** in Pune, India. I’m finishing my B.Tech
 
 Across three internships and freelance work, I’ve built web applications, written database queries and helped deploy Django services. I also led two teams to [hackathon wins](#hackathon-wins).
 
-[**Try Folio with sample invoices**](https://folio-invoice-extractor.onrender.com/demo/) · [**Plan a trip with Atlas**](https://atlas-travel-planner.onrender.com/) · [Experience](#experience) · [Play my games](https://jaypethad.itch.io/)
+[**Plan a trip with Atlas**](https://atlas-travel-planner.onrender.com/) · [**Try Folio with sample invoices**](https://folio-invoice-extractor.onrender.com/demo/) · [Experience](#experience) · [Play my games](https://jaypethad.itch.io/)
 
 ## Featured projects
-
-### [Folio · Amazon Invoice Extractor](https://github.com/Jaypethad9/amazon_invoice_extractor)
-
-If you correct a GST amount and upload the same invoice again, Folio keeps your correction. You can compare the values against the original document before exporting them to Excel.
-
-I built Folio in Django to extract **17 fields per invoice** from batches of up to **25 Amazon India invoices**. It reads selectable PDF text with PyMuPDF and uses Tesseract OCR for scans and photos.
-
-[**Explore 12 sample invoices**](https://folio-invoice-extractor.onrender.com/demo/) · [Source code](https://github.com/Jaypethad9/amazon_invoice_extractor) · [50 automated tests in GitHub Actions](https://github.com/Jaypethad9/amazon_invoice_extractor/actions/workflows/tests.yml)
-
-[![Folio dashboard showing invoice totals, seller filters and Excel export](https://raw.githubusercontent.com/Jaypethad9/amazon_invoice_extractor/main/docs/dashboard.png)](https://folio-invoice-extractor.onrender.com/)
 
 ### [Atlas · Multi-agent AI travel planner](https://github.com/Jaypethad9/Multi-Agent-AI-travel-planner)
 
@@ -40,6 +30,16 @@ I tried planning an eight-day trip from Mumbai to Bali. The itinerary had all ei
 The map only showed days with a place it could locate. Now the dates you enter determine the day buttons, even when Atlas can’t place a stop.
 
 </details>
+
+### [Folio · Amazon Invoice Extractor](https://github.com/Jaypethad9/amazon_invoice_extractor)
+
+If you correct a GST amount and upload the same invoice again, Folio keeps your correction. You can compare the values against the original document before exporting them to Excel.
+
+I built Folio in Django to extract **17 fields per invoice** from batches of up to **25 Amazon India invoices**. It reads selectable PDF text with PyMuPDF and uses Tesseract OCR for scans and photos.
+
+[**Explore 12 sample invoices**](https://folio-invoice-extractor.onrender.com/demo/) · [Source code](https://github.com/Jaypethad9/amazon_invoice_extractor) · [50 automated tests in GitHub Actions](https://github.com/Jaypethad9/amazon_invoice_extractor/actions/workflows/tests.yml)
+
+[![Folio dashboard showing invoice totals, seller filters and Excel export](https://raw.githubusercontent.com/Jaypethad9/amazon_invoice_extractor/main/docs/dashboard.png)](https://folio-invoice-extractor.onrender.com/)
 
 *Both demos run on free Render instances and may take a moment to wake up. Download your Atlas itinerary before leaving because saved trips disappear when the service spins down.*
 
