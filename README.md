@@ -2,51 +2,71 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jay-pethad-963486271/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:jpethad9@gmail.com)
 
-[**Try Atlas**](https://atlas-travel-planner.onrender.com/) · [**Try Folio**](https://folio-invoice-extractor.onrender.com/) · [**Play my games**](https://jaypethad.itch.io/)
+# Hi, I’m Jay Pethad
 
-Hi, I’m Jay. I’m studying computer science at MIT ADT University in Pune and graduating in 2027. I’m looking for work in **Python backend development and AI engineering**.
+I build **Python and Django backends** in Pune, India. I’m finishing my B.Tech in Computer Science and Engineering at MIT ADT University in June 2027 and looking for **backend and software engineering internships**.
 
-I mostly write Python. I’ve also made five games in Unity, all playable in a browser.
+Across three internships and freelance work, I’ve built web applications, written database queries and helped deploy Django services. I also led two teams to [hackathon wins](#hackathon-wins).
 
-## What I’ve been working on
+[**Try Folio with sample invoices**](https://folio-invoice-extractor.onrender.com/demo/) · [**Plan a trip with Atlas**](https://atlas-travel-planner.onrender.com/) · [Experience](#experience) · [Play my games](https://jaypethad.itch.io/)
+
+## Featured projects
+
+### [Folio · Amazon Invoice Extractor](https://github.com/Jaypethad9/amazon_invoice_extractor)
+
+If you correct a GST amount and upload the same invoice again, Folio keeps your correction. You can compare the values against the original document before exporting them to Excel.
+
+I built Folio in Django to extract **17 fields per invoice** from batches of up to **25 Amazon India invoices**. It reads selectable PDF text with PyMuPDF and uses Tesseract OCR for scans and photos.
+
+[**Explore 12 sample invoices**](https://folio-invoice-extractor.onrender.com/demo/) · [Source code](https://github.com/Jaypethad9/amazon_invoice_extractor) · [50 automated tests in GitHub Actions](https://github.com/Jaypethad9/amazon_invoice_extractor/actions/workflows/tests.yml)
+
+[![Folio dashboard showing invoice totals, seller filters and Excel export](https://raw.githubusercontent.com/Jaypethad9/amazon_invoice_extractor/main/docs/dashboard.png)](https://folio-invoice-extractor.onrender.com/)
 
 ### [Atlas · Multi-agent AI travel planner](https://github.com/Jaypethad9/Multi-Agent-AI-travel-planner)
+
+You can ask Atlas to “keep the hike, but let me sleep in.” LangGraph routes requests to flight, hotel, weather and budget agents. Django streams progress to the browser, and SQLite checkpoints let you revise a saved draft before approving it.
+
+I use [GitHub Actions](https://github.com/Jaypethad9/Multi-Agent-AI-travel-planner/actions/workflows/ci.yml) to run offline regression tests, check migrations and JavaScript syntax, and build the Docker image.
+
+[**Plan a trip**](https://atlas-travel-planner.onrender.com/) · [Source code](https://github.com/Jaypethad9/Multi-Agent-AI-travel-planner) · [How it works](https://github.com/Jaypethad9/Multi-Agent-AI-travel-planner#inside-the-planner)
+
+[![Atlas showing a five-day trip from Mumbai to Tokyo with the first evening in Asakusa expanded](https://raw.githubusercontent.com/Jaypethad9/Multi-Agent-AI-travel-planner/main/docs/tokyo.png)](https://atlas-travel-planner.onrender.com/)
+
+<details>
+<summary>Why two days disappeared from the map</summary>
 
 I tried planning an eight-day trip from Mumbai to Bali. The itinerary had all eight days. The map went straight from day four to day seven.
 
 The map only showed days with a place it could locate. Now the dates you enter determine the day buttons, even when Atlas can’t place a stop.
 
-Atlas uses LangGraph to coordinate flight, hotel, weather and budget research. Django sends progress updates to the browser as each agent finishes. I save a checkpoint in SQLite so you can come back to a draft and ask for a change as small as “keep the hike, but let me sleep in.”
-
-[![Atlas showing a five-day trip from Mumbai to Tokyo with the first evening in Asakusa expanded](https://raw.githubusercontent.com/Jaypethad9/Multi-Agent-AI-travel-planner/main/docs/tokyo.png)](https://atlas-travel-planner.onrender.com/)
-
-[**Plan a trip**](https://atlas-travel-planner.onrender.com/) · [Source code](https://github.com/Jaypethad9/Multi-Agent-AI-travel-planner) · [How it works](https://github.com/Jaypethad9/Multi-Agent-AI-travel-planner#inside-the-planner)
-
-*The free demo may take a moment to wake up. Download your plan before leaving, since saved trips disappear when the service spins down.*
-
-<details>
-<summary>How I evaluated an earlier version of the planner</summary>
-
-I wrote 10 cases to track answer quality, agent selection, latency and execution failures. After debugging runtime errors and refining the scoring logic, I reran the same cases.
-
-| Measure | First run | After changes |
-| --- | ---: | ---: |
-| Cases completed successfully | 2 of 10 | **10 of 10** |
-| Average heuristic score | 15% | **84.9%** |
-
 </details>
 
-### [Folio · Amazon Invoice Extractor](https://github.com/Jaypethad9/amazon_invoice_extractor)
+*Both demos run on free Render instances and may take a moment to wake up. Download your Atlas itinerary before leaving because saved trips disappear when the service spins down.*
 
-If you’ve already fixed a GST amount once, uploading the same invoice again shouldn’t undo your work. Folio remembers those corrections and lets you check each number against the original invoice before exporting to Excel.
+## Experience
 
-It handles up to 25 Amazon India invoices at a time. I use PyMuPDF for PDFs with selectable text and Tesseract OCR for scans and photos. Folio extracts 17 fields per invoice. I run 50 automated tests through GitHub Actions.
+| Role | What I worked on |
+| --- | --- |
+| **Backend Developer Intern · InnoBytes (Erfinden Technologies)**<br>Jun – Nov 2025 | Built five Django APIs for login, products and orders. Wrote database queries and helped test and deploy the app. |
+| **Django Developer Intern · The Breakout Hunt**<br>Jan – Mar 2025 | Implemented Django features with senior developers, documented changes and tracked release dates. |
+| **Freelance Developer · Upwork**<br>Dec 2023 – Oct 2024 | Worked with clients to define requirements, agree on milestones and hand over completed projects. |
+| **Web Development Intern · Cyber Sanskar**<br>Jun – Sep 2023 | Worked with designers and backend developers on web features and shared progress with partner teams. |
 
-[![Folio dashboard showing invoice totals, seller filters and Excel export](https://raw.githubusercontent.com/Jaypethad9/amazon_invoice_extractor/main/docs/dashboard.png)](https://folio-invoice-extractor.onrender.com/)
+## Hackathon wins
 
-[**Explore 12 sample invoices**](https://folio-invoice-extractor.onrender.com/) · [Source code](https://github.com/Jaypethad9/amazon_invoice_extractor) · [Dashboard preview](https://github.com/Jaypethad9/amazon_invoice_extractor/blob/main/docs/dashboard.png)
+Both were two-day competitions at Vidyalankar Polytechnic. I led each team and worked on the Django and MySQL backend.
 
-*The free Render instance may take a moment to wake up.*
+- **Winner · Vidyalankar Hackathon 2024** — Our five-person team built an e-commerce site for overseas customers with product categories and live order-status tracking.
+- **First prize · Industrial Hackathon 2023** — Our six-person team built a ship parts dealership site that displayed inventory, logged user activity and retrieved product details from an external website.
+
+## Technical skills
+
+- **Backend and databases** · Python, Django, REST APIs, SQL, PostgreSQL, MySQL, SQLite
+- **AI and document processing** · LangGraph, MCP, PyMuPDF, Tesseract OCR, OpenPyXL
+- **Testing and deployment** · Django tests, GitHub Actions, Docker, Render, Git, Postman
+- **Other languages and tools** · JavaScript, Java, C, C++, C#, Unity
+
+## More projects
 
 ### [Game portfolio · Five playable browser games](https://github.com/Jaypethad9/game-portfolio)
 
@@ -55,70 +75,6 @@ I made these in Unity with C#. If you only try one, start with my [nine-level pl
 [![Play the platformer — a jump over a saw in the first level](https://raw.githubusercontent.com/Jaypethad9/game-portfolio/HEAD/screenshots/platformer.png)](https://jaypethad.itch.io/platformer-game)
 
 [Top Down Driver](https://jaypethad.itch.io/top-down-driver) · [Snowboarder](https://jaypethad.itch.io/snowboarder-game) · [Chess](https://jaypethad.itch.io/chess-game) · [Quiz-I-Cool](https://jaypethad.itch.io/quiz-game)
-
-## Experience
-
-**Backend Developer Intern · InnoBytes (Erfinden Technologies)**  
-June – November 2025
-
-I built five Django APIs for login, products and orders, worked on the database queries behind them and helped test and deploy the app.
-
-**Django Developer Intern · The Breakout Hunt**  
-January – March 2025
-
-I worked with senior developers on Django features, documented what changed and tracked release dates.
-
-**Freelance Developer · Upwork**  
-December 2023 – October 2024
-
-I worked directly with clients to agree on what to build, split the work into milestones and hand over the finished project.
-
-**Web Development Intern · Cyber Sanskar**  
-June – September 2023
-
-I worked with designers and backend developers on web projects and shared progress with partner teams.
-
-<details>
-<summary>Languages and tools I’ve used</summary>
-
-**Backend & databases**
-
-![Python](https://img.shields.io/badge/Python-155B50?style=flat-square&logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-155B50?style=flat-square&logo=django&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST%20APIs-155B50?style=flat-square)
-![SQL](https://img.shields.io/badge/SQL-155B50?style=flat-square)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-155B50?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-155B50?style=flat-square&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-155B50?style=flat-square&logo=sqlite&logoColor=white)
-
-**AI & data**
-
-![LangGraph](https://img.shields.io/badge/LangGraph-57449A?style=flat-square&logo=langgraph&logoColor=white)
-![LLM integrations](https://img.shields.io/badge/LLM%20integrations-57449A?style=flat-square)
-![MCP](https://img.shields.io/badge/MCP-57449A?style=flat-square)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-57449A?style=flat-square&logo=tensorflow&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-57449A?style=flat-square&logo=opencv&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-57449A?style=flat-square&logo=pandas&logoColor=white)
-![OpenPyXL](https://img.shields.io/badge/OpenPyXL-57449A?style=flat-square)
-
-**Other languages & game development**
-
-![Java](https://img.shields.io/badge/Java-235780?style=flat-square)
-![JavaScript](https://img.shields.io/badge/JavaScript-235780?style=flat-square&logo=javascript&logoColor=white)
-![C](https://img.shields.io/badge/C-235780?style=flat-square&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-235780?style=flat-square&logo=cplusplus&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-235780?style=flat-square)
-![Unity](https://img.shields.io/badge/Unity-235780?style=flat-square&logo=unity&logoColor=white)
-
-**Development & API testing**
-
-![Git](https://img.shields.io/badge/Git-374151?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-374151?style=flat-square&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-374151?style=flat-square&logo=postman&logoColor=white)
-
-</details>
-
-## More projects
 
 - [Commission Zero](https://github.com/Jaypethad9/Commission_Zero) — A service marketplace with customer and provider dashboards, approval flows and chat. [Related repository](https://github.com/Jaypethad9/comissionzeroo)
 - [Non-Veg Mart](https://github.com/Jaypethad9/Non-veg-mart) — Django e-commerce project.
@@ -143,17 +99,8 @@ I worked with designers and backend developers on web projects and shared progre
 
 ## Education
 
-**B.Tech in Computer Science and Engineering** · MIT ADT University, Pune · 2024–2027 (expected)  
+**B.Tech in Computer Science and Engineering** · MIT ADT University, Pune · 2024 – June 2027 (expected)  
 **Diploma in Computer Engineering** · Vidyalankar Polytechnic, Mumbai · 2021–2024
-
-<details>
-<summary>GitHub activity</summary>
-
-![](https://github-readme-stats.shion.dev/api?username=Jaypethad9&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=Jaypethad9&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Jaypethad9&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
-</details>
 
 ---
 
